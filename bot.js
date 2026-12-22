@@ -41,3 +41,5 @@ console.log(domain ? `bot is started (webhook on ${domain})` : 'bot is started (
 
 process.once('SIGINT',()=>bot.stop('SIGINT'))
 process.once('SIGTERM',()=>bot.stop('SIGTERM'))
+
+bot.launch();
